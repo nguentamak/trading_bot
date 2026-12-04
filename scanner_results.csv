@@ -1,3 +1,5 @@
 Ticker,Category,Price,RSI,Signal,Conviction_Score,Sortino,Calmar,Max_Drawdown_pct,SL_1.5xATR,TP_3.0xATR
-CSCO,US_Large_Caps,109.06,58.6,BUY - Breakout 3J & Momentum,75,1.4,1.45,-29.74,102.61,121.96
-LUV,US_Large_Caps,47.13,57.9,BUY - Breakout 3J & Momentum,80,1.53,1.02,-33.49,44.85,51.69
+BMY,US_Large_Caps,64.88,55.0,BUY - Breakout 3J & Momentum,80,1.84,1.89,-15.91,62.36,69.92
+ED,US_Large_Caps,121.69,55.8,BUY - Breakout 3J & Momentum,90,2.51,3.02,-10.0,118.42,128.23
+DUK,US_Large_Caps,132.17,64.4,BUY - Breakout 3J & Momentum,75,1.44,1.28,-13.67,129.21,138.08
+DOC,US_Large_Caps,20.7,60.0,BUY - Breakout 3J & Momentum,90,1.92,1.65,-18.12,20.0,22.11
