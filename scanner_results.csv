@@ -1,2 +1,2 @@
 Ticker,Category,Price,RSI,Signal,Conviction_Score,Sortino,Calmar,Max_Drawdown_pct,SL_1.5xATR,TP_3.0xATR
-ABNB,US_Large_Caps,189.58,60.9,BUY - Breakout 3J & Momentum,90,2.03,2.27,-21.48,180.99,206.77
+ABBV,US_Large_Caps,293.04,61.3,BUY - Breakout 3J & Momentum,90,1.92,2.22,-15.74,283.47,312.18
