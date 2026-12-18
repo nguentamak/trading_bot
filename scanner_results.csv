@@ -1,3 +1,4 @@
 Ticker,Category,Price,RSI,Signal,Conviction_Score,Sortino,Calmar,Max_Drawdown_pct,SL_1.5xATR,TP_3.0xATR
-AMD,US_Large_Caps,507.18,62.8,BUY - Breakout 3J & Momentum,80,2.35,4.06,-37.73,459.21,603.12
-MRNA,US_Large_Caps,242.05,55.7,BUY - Breakout 3J & Momentum,80,6.24,20.16,-34.16,212.58,301.0
+AMD,US_Large_Caps,512.84,63.1,BUY - Breakout 3J & Momentum,80,2.25,3.74,-37.73,463.63,611.27
+CRWD,US_Large_Caps,255.14,57.3,BUY - Breakout 3J & Momentum,80,2.49,4.1,-27.51,230.48,304.46
+TXN,US_Large_Caps,299.9,55.5,BUY - Breakout 3J & Momentum,80,2.04,3.18,-23.37,281.03,337.64
