@@ -1,2 +1,6 @@
 Ticker,Category,Price,RSI,Signal,Conviction_Score,Sortino,Calmar,Max_Drawdown_pct,SL_1.5xATR,TP_3.0xATR
-BRK-B,US_Large_Caps,584.17,55.9,BUY - Breakout 3J & Momentum,75,1.34,2.0,-8.4,571.18,610.15
+ABBV,US_Large_Caps,290.74,57.3,BUY - Breakout 3J & Momentum,80,1.72,1.94,-15.74,282.08,308.05
+BRK-B,US_Large_Caps,585.42,56.6,BUY - Breakout 3J & Momentum,75,1.36,2.01,-8.4,572.05,612.15
+HPE,US_Large_Caps,49.95,58.5,BUY - Breakout 3J & Momentum,90,2.16,2.4,-45.29,46.19,57.48
+OKTA,US_Large_Caps,231.07,58.4,BUY - Breakout 3J & Momentum,90,2.91,4.94,-33.1,207.37,278.47
+V,US_Large_Caps,440.76,56.5,BUY - Breakout 3J & Momentum,80,1.56,1.47,-17.18,428.81,464.67
